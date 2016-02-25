@@ -2,6 +2,6 @@
 
 __author__ = 'sloev'
 __email__ = '873297+sloev@users.noreply.github.com'
-__version__ = '0.2.4'
+__version__ = '0.2.5'
 
 from exceptions import PycormValidationError, PycormSchemaError
