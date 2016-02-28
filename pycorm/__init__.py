@@ -4,4 +4,3 @@ __author__ = 'sloev'
 __email__ = '873297+sloev@users.noreply.github.com'
 __version__ = '0.2.7'
 
-from exceptions import PycormValidationError, PycormSchemaError
