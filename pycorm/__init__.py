@@ -2,6 +2,6 @@
 
 __author__ = 'sloev'
 __email__ = '873297+sloev@users.noreply.github.com'
-__version__ = '0.2.11'
+__version__ = '0.2.12'
 
 from pycorm import BaseModel, StringField, NumberField
